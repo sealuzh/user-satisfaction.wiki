@@ -1,1 +1,2 @@
-Welcome to the user-satisfaction wiki!
+### About the collected Code Quality Metrics
+See the complete description of all the [quality metrics](https://github.com/sealuzh/user-satisfaction/wiki/Code-Quality-Metrics) computed with our scripts.
