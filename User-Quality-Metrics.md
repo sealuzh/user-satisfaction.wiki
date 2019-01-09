@@ -1,4 +1,4 @@
-# 1. Intention Categories Definition
+# 1. Intention Categories Definitions
 
 | Category  |  Description |
 |---|---|
@@ -8,6 +8,7 @@
 | Problem Discovery (PD)  | Sentences reporting unexpected behavior or issues   | 
 | Other | Sentences not belonging to any of the previous category    | 
 
+# 2. Topic Definitions
 
 | Category  |  Description |
 |---|---|
@@ -24,4 +25,3 @@
 | Model | Sentences reporting feedback about specific devices or OS versions   | 
 | Company | Sentences containing feedback related to the company/team which develops the app   | 
 | Other  | Sentences not treating any of the previous topics    | 
-
